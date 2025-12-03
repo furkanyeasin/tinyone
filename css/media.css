@@ -1,0 +1,358 @@
+/*Extra Small devices (landscape phones, less than 576px) start*/
+
+@media (max-width: 575px) {
+
+    /*    header start*/
+    header {
+        padding: 5px;
+    }
+
+    ul li {
+        padding-left: 0;
+    }
+
+    ul li {
+        font-size: 20px;
+    }
+
+    /*    header end*/
+    /*    slider start*/
+    .slider {
+        padding-bottom: 50px;
+    }
+
+    .carousel-indicators {
+        bottom: -45px;
+    }
+
+    .carousel-indicators [data-bs-target] {
+        height: 10px;
+        width: 10px;
+    }
+
+    .slider_text {
+        margin: 0 0 35px;
+    }
+
+    .slider_text h1 {
+        font-size: 25px;
+    }
+
+    .slider_text h2 {
+        font-size: 18px;
+        margin: 12px 0 10px;
+    }
+
+    .slider_icon ul li i {
+        font-size: 35px;
+    }
+
+    /*    slider end*/
+    /*    feature start*/
+    .feature {
+        padding: 30px;
+    }
+
+    .title h1 {
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+
+    .title p {
+        font-size: 16px;
+    }
+
+    .feature_wrapper {
+        margin-top: 30px;
+    }
+
+    .feature_text {
+        text-align: center;
+    }
+
+    .feature_icon i {
+        margin-top: 0;
+        font-size: 30px;
+    }
+
+    .feature_text h2 {
+        font-size: 20px;
+        margin: 8px 0;
+    }
+
+    /*    feature end*/
+    /*    footer start*/
+    footer {
+        padding: 30px 0;
+    }
+
+    form {
+        margin-top: 25px;
+    }
+
+    form .form_input {
+        padding: 5px 10px;
+    }
+
+    form .form_btn {
+        margin-top: 15px;
+        padding: 5px 20px;
+        width: 100%;
+    }
+
+    .footer_address {
+        margin-bottom: 30px;
+    }
+
+    .footer_icon {
+        margin: 40px 0;
+    }
+
+    .footer_icon ul li {
+        padding-left: 15px;
+    }
+
+    .footer_icon ul li i {
+        font-size: 20px;
+    }
+
+    .footer_address {
+        margin-bottom: 30px;
+    }
+
+    /*    footer end*/
+}
+
+/*Extra Small devices (landscape phones, less than 576px) end*/
+
+/*Small devices (landscape phones, 576px and up) start*/
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+    /*    header start*/
+    header {
+        padding: 15px;
+    }
+
+    ul li {
+        padding-left: 0;
+    }
+
+    /*    header end*/
+    /*    slider start*/
+    .slider {
+        padding-bottom: 50px;
+    }
+
+    .carousel-indicators {
+        bottom: -40px;
+    }
+
+    .carousel-indicators [data-bs-target] {
+        height: 10px;
+        width: 10px;
+    }
+
+    .slider_text {
+        margin: 0 0 35px;
+    }
+
+    .slider_text h1 {
+        font-size: 25px;
+    }
+
+    .slider_text h2 {
+        font-size: 18px;
+        margin: 12px 0 10px;
+    }
+
+    .slider_icon ul li i {
+        font-size: 35px;
+    }
+
+    /*    slider end*/
+    /*    feature start*/
+    .feature {
+        padding: 50px;
+    }
+
+    .title h1 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .title p {
+        font-size: 16px;
+    }
+
+    .feature_wrapper {
+        margin-top: 35px;
+    }
+
+    .feature_text {
+        text-align: center;
+    }
+
+    .feature_icon i {
+        margin-top: 0;
+        font-size: 35px;
+    }
+
+    .feature_text h2 {
+        font-size: 20px;
+        margin: 8px 0;
+    }
+
+    /*    feature end*/
+    /*    footer start*/
+    footer {
+        padding: 50px 0;
+    }
+
+    form {
+        margin-top: 25px;
+    }
+
+    form .form_input {
+        padding: 10px 15px;
+    }
+
+    form .form_btn {
+        padding: 10px 25px;
+    }
+
+    .footer_icon {
+        margin: 45px 0;
+    }
+
+    .footer_icon ul li {
+        padding-left: 20px;
+    }
+
+    .footer_icon ul li i {
+        font-size: 25px;
+    }
+
+    .footer_address {
+        margin-bottom: 40px;
+    }
+
+    /*    footer end*/
+}
+
+/*Small devices (landscape phones, 576px and up) end*/
+/*Medium devices (tablets, 768px and up) start */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    /*    header start*/
+    header {
+        padding: 25px;
+    }
+
+    ul li {
+        padding-left: 0;
+    }
+
+    /*    header end*/
+    /*    slider start*/
+    .slider {
+        padding-bottom: 80px;
+    }
+
+    .carousel-indicators {
+        bottom: -75px;
+    }
+
+    .slider_text {
+        margin: 50px 0 50px;
+    }
+
+    .slider_text h1 {
+        font-size: 30px;
+    }
+
+    .slider_text h2 {
+        margin: 15px 0 10px;
+    }
+
+    .slider_icon ul li i {
+        font-size: 37px;
+    }
+
+    /*    slider end*/
+    /*    feature start*/
+    .feature {
+        padding: 80px 0;
+    }
+
+    .title h1 {
+        font-size: 30px;
+    }
+
+    .title h1 {
+        margin-bottom: 15px;
+    }
+
+    .title p {
+        font-size: 18px;
+    }
+
+    .feature_wrapper {
+        margin-top: 50px;
+    }
+
+    .feature_icon i {
+        font-size: 40px;
+        margin-top: 3px;
+    }
+
+    .feature_text h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    /*    feature end*/
+    /*    footer start*/
+    footer {
+        padding: 80px 0;
+    }
+
+    form .form_input {
+        padding: 12px 15px;
+    }
+
+    form .form_btn {
+        padding: 12px 25px;
+    }
+
+    .footer_icon {
+        margin: 60px 0;
+    }
+
+    .footer_icon ul li {
+        padding-left: 30px;
+    }
+
+    .footer_icon ul li i {
+        font-size: 35px;
+    }
+
+    /*    footer end*/
+}
+
+/*Medium devices (tablets, 768px and up) end */
+
+/*Large devices (desktops, 992px and up) start*/
+@media (min-width: 992px) and (max-width: 1199px) {}
+
+/*Large devices (desktops, 992px and up) end*/
+
+/*Extra large devices (large desktops, 1200px and up) start*/
+@media (min-width: 1200px) and (max-width: 1399px) {}
+
+/*Extra large devices (large desktops, 1200px and up) end*/
+/*Extra Extra large devices (large desktops, 1400px and up) start*/
+@media (min-width: 1400px) {}
+
+/*Extra Extra large devices (large desktops, 1400px and up) end*/
